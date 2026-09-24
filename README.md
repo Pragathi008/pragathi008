@@ -1,44 +1,98 @@
 # Hi there, I'm Pragathi! 👋
 
-An **AI & Machine Learning Engineer** passionate about building data-driven systems, exploring applied deep learning, and turning models into scalable, real-world solutions.
+An **AI & Computer Science student transitioning into Business & Data Analytics**, passionate about using data to understand problems, identify insights, and support better business decisions.
+
+I enjoy working at the intersection of **data, technology, and business** — from analyzing customer behavior and business processes to building dashboards and translating data into actionable insights.
 
 ---
 
 ### 🚀 About Me
 
-- 🎓 **Education:** B.Tech in Artificial Intelligence & Machine Learning
-- 💡 **Interests:** Machine Learning, Computer Vision, Predictive Modeling & Edge AI
-- 🛠️ **Current Focus:** Deepening my knowledge of production ML pipelines, MLOps, and multilingual AI applications
-- 🌱 **Languages:** English, Hindi, and currently learning Japanese (日本語学習中 🇯🇵)
-- 💬 **Ask me about:** Python, ML algorithms, neural networks, or project architecture
+* 🎓 **Education:** B.Tech in Artificial Intelligence & Machine Learning
+* 💼 **Career Focus:** Business Analyst | Data Analyst | Product Analyst
+* 📊 **Interests:** Data Analysis, Business Intelligence, Product Analytics, Process Improvement & Customer Insights
+* 🔍 **What I enjoy:** Breaking down complex problems, analyzing data, identifying patterns, and converting findings into practical solutions
+* 🛠️ **Currently Learning:** SQL, Advanced Excel, Power BI, Business Analysis, Agile & Product Management
+* 🤖 **Technical Background:** AI/ML, Python, data processing and automation
+* 🌱 **Languages:** English, Hindi, and currently learning Japanese (日本語学習中 🇯🇵)
 
 ---
 
-### 🛠️ Tech Stack & Skills
+### 🧠 Analyst Skills
 
-**Languages:**  
-`Python` `C++` `SQL` `Bash`
+**Data & Analytics**
+`SQL` `Excel` `Python` `Pandas` `NumPy`
 
-**Machine Learning & Data Science:**  
-`PyTorch` `TensorFlow` `Scikit-Learn` `Pandas` `NumPy` `OpenCV`
+**Business Intelligence & Visualization**
+`Power BI` `Tableau` `Data Visualization` `Dashboarding` `KPI Analysis`
 
-**Developer Tools & Platforms:**  
-`Git` `GitHub` `Docker` `Linux` `VS Code` `Jupyter`
+**Business Analysis**
+`Requirements Gathering` `User Stories` `Process Mapping` `BRD` `FRD` `Stakeholder Analysis` `Agile` `SDLC`
+
+**Product & Business**
+`Product Analytics` `Customer Behavior Analysis` `Process Improvement` `Business Insights` `Problem Solving`
+
+**AI & Technical Background**
+`Machine Learning` `Scikit-Learn` `OpenCV` `TensorFlow` `PyTorch`
+
+**Tools**
+`Git` `GitHub` `Jupyter` `VS Code`
 
 ---
 
 ### 📂 Featured Projects
 
-*Check out some of the work I've been building:*
+Here are some of the projects I've worked on to apply **analytics, business problem-solving, and technology** to real-world scenarios:
 
-- **[Project 1 Name](https://github.com/your-username/project-1)**  
-  *Brief 1–2 sentence description of what the project solves, key architecture used, and its primary result (e.g., "Achieved 92% AUROC on medical imaging classification").*
+#### 🛒 E-Commerce Checkout & Customer Behavior Analytics
 
-- **[Project 2 Name](https://github.com/your-username/project-2)**  
-  *Brief summary of the data pipeline, model training, and deployment (e.g., "Real-time wearable sensor anomaly detection with FastAPI backend").*
+Analyzed customer behavior and checkout activity to identify potential drop-off points, conversion patterns, and opportunities for improving the customer journey.
 
-- **[Project 3 Name](https://github.com/your-username/project-3)**  
-  *A highlighted end-to-end full-stack or data visualization project.*
+**Skills:** `SQL` `Python` `Excel` `Power BI` `Data Analysis`
+
+---
+
+#### 🎟️ Ticket Vendor Analytics
+
+Built an analytics solution to analyze ticket vendor data, identify important business trends, and generate insights that can support better operational and business decisions.
+
+**Skills:** `Python` `SQL` `Data Analysis` `Visualization`
+
+---
+
+#### 📊 Business Intelligence Dashboard
+
+Created an interactive dashboard to track key business metrics, identify trends, and provide stakeholders with an easy-to-understand view of performance.
+
+**Skills:** `Power BI` `Excel` `Data Visualization` `KPI Analysis`
+
+---
+
+### 🔎 What I'm Currently Exploring
+
+* 📊 Business & Data Analytics
+* 💼 Business Analysis & Product Analytics
+* 🧮 SQL & Advanced Excel
+* 📈 Power BI & Data Visualization
+* 🔄 Process Mapping & Requirements Analysis
+* 🚀 Product Management & Agile
+* 🤖 Generative AI for Business & Analytics
+
+---
+
+### 📈 My Approach
+
+**Business Problem → Data → Analysis → Insights → Action**
+
+I believe analytics isn't just about creating dashboards or writing SQL queries — it's about understanding **why a problem exists, what the data is telling us, and how those insights can support better decisions.**
+
+---
+
+### 📫 Let's Connect
+
+* 💼 **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
+* 📧 **Email:** [your.email@example.com](mailto:your.email@example.com)
+* 🌐 **Portfolio:** [yourportfolio.com](https://yourportfolio.com)
 
 ---
 
@@ -48,11 +102,3 @@ An **AI & Machine Learning Engineer** passionate about building data-driven syst
   <img src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" width="48%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=radical&hide_border=true" alt="Top Languages" width="40%" />
 </p>
-
----
-
-### 📫 Connect With Me
-
-- 💼 **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
-- 📧 **Email:** [your.email@example.com](mailto:your.email@example.com)
-- 🌐 **Portfolio / Blog:** [yourportfolio.com](https://yourportfolio.com)
